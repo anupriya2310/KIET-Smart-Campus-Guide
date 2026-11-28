@@ -1,0 +1,171 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #10264a, #28669d);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+header {
+    color: white;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+header p {
+    color: #dceaff;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+#menuTitle {
+    color: #174c83;
+}
+
+#instruction {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+}
+
+.option-button {
+    padding: 17px;
+    border: none;
+    border-radius: 10px;
+    background: #e9f1ff;
+    color: #174c83;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: left;
+    transition: 0.2s;
+}
+
+.option-button:hover {
+    background: #cbdfff;
+    transform: translateY(-2px);
+}
+
+.voice-area {
+    margin-top: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.voice-area select {
+    padding: 11px;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+}
+
+.voice-area button,
+.input-area button {
+    padding: 12px 17px;
+    background: #0879e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.input-area {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.input-area input {
+    padding: 12px;
+    width: 190px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+}
+
+.answer-box {
+    background: #edf3ff;
+    padding: 22px;
+    border-radius: 12px;
+    margin-top: 22px;
+    text-align: left;
+}
+
+#answerTitle {
+    color: #174c83;
+}
+
+#answerText {
+    white-space: pre-line;
+    line-height: 1.8;
+    color: #333;
+}
+
+.navigation {
+    margin-top: 20px;
+}
+
+.navigation button {
+    padding: 12px 20px;
+    margin: 5px;
+    background: #174c83;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#status {
+    color: #c0392b;
+}
+
+footer {
+    color: white;
+    margin-top: 25px;
+}
+
+@media (max-width: 600px) {
+
+    .options {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    .input-area {
+        flex-wrap: wrap;
+    }
+
+}

@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>KIET Smart Campus Guide</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+
+            <h1>🎓 KIET Smart Campus Guide</h1>
+
+            <p>Your Voice-Controlled Campus Assistant</p>
+
+            <p>KIET Deemed to be University, Ghaziabad</p>
+
+        </header>
+
+        <main class="card">
+
+            <h2 id="menuTitle">
+                Welcome to KIET!
+            </h2>
+
+            <p id="instruction">
+                Please select an option.
+            </p>
+
+            <div id="options" class="options"></div>
+
+            <div id="answerBox" class="answer-box"
+                 style="display:none;">
+
+                <h3 id="answerTitle"></h3>
+
+                <p id="answerText"></p>
+
+            </div>
+
+            <div class="voice-area">
+
+                <label for="language">Voice Language:</label>
+
+                <select id="language">
+
+                    <option value="en-IN">English</option>
+
+                    <option value="hi-IN">Hindi</option>
+
+                </select>
+
+                <button onclick="speakMenu()">
+                    🔊 Read Menu
+                </button>
+
+                <button onclick="startVoice()">
+                    🎤 Speak Option
+                </button>
+
+            </div>
+
+            <div class="input-area">
+
+                <input
+                    type="number"
+                    id="choiceInput"
+                    placeholder="Enter option number"
+                    min="0"
+                >
+
+                <button onclick="submitChoice()">
+                    Submit
+                </button>
+
+            </div>
+
+            <div class="navigation">
+
+                <button id="backButton"
+                        onclick="goBack()"
+                        style="display:none;">
+
+                    ⬅ Back
+
+                </button>
+
+                <button onclick="goHome()">
+
+                    🏠 Main Menu
+
+                </button>
+
+            </div>
+
+            <p id="status"></p>
+
+        </main>
+
+        <footer>
+
+            KIET Smart Campus Guide | AI Project Exhibition
+
+        </footer>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}">
+    </script>
+
+</body>
+
+</html>

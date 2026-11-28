@@ -1,0 +1,370 @@
+
+{
+  "title": "Welcome to KIET Smart Campus Guide! Select an option.",
+  "options": [
+    {
+      "id": "1",
+      "label": "Central Library (KRC)",
+      "children": [
+        {
+          "id": "1",
+          "label": "Where is the Library?",
+          "answer": "CENTRAL LIBRARY (KRC)\n\nThe Central Library is reported opposite the main administration and visitor parking area.\n\nLandmark: Main administration and visitor parking.\n\nExact walking route should be confirmed using campus signboards."
+        },
+        {
+          "id": "2",
+          "label": "Library Facilities",
+          "answer": "The Central Library provides books, a Book Bank, e-learning resources, electronic resources and self-study facilities."
+        },
+        {
+          "id": "3",
+          "label": "Library Timings",
+          "answer": "The previously collected campus information mentions self-study facilities from 9 AM to 2 AM. Please confirm the current library schedule from the library notice board."
+        },
+        {
+          "id": "4",
+          "label": "How to Reach the Library?",
+          "answer": "The library is reported opposite the main administration and visitor parking area. Follow campus direction boards for the exact walking route from your current position."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "label": "Canteens and Food Outlets",
+      "children": [
+        {
+          "id": "1",
+          "label": "Green Chilli",
+          "answer": "GREEN CHILLI - KIET CANTEEN\n\nThe main campus canteen serving meals, snacks and refreshments.\n\nExact counter position and current timings need campus verification."
+        },
+        {
+          "id": "2",
+          "label": "Healthy Hut",
+          "answer": "HEALTHY HUT\n\nA student refreshment and hangout outlet, previously known as Amul Parlour. Known for coffee, shakes and quick bites.\n\nExact location and timings need verification."
+        },
+        {
+          "id": "3",
+          "label": "Nishu's",
+          "answer": "NISHU'S\n\nA food outlet listed in KIET's 2025-26 student information. Exact menu, counter location and timings need confirmation."
+        },
+        {
+          "id": "4",
+          "label": "BigTreat",
+          "answer": "BIGTREAT\n\nA campus food outlet listed in the 2025-26 student information. Exact location and menu need confirmation."
+        },
+        {
+          "id": "5",
+          "label": "Nescafe",
+          "answer": "NESCAFE\n\nA coffee and refreshment outlet reported in campus information. Exact kiosk location needs verification."
+        },
+        {
+          "id": "6",
+          "label": "Hungry Nites",
+          "answer": "HUNGRY NITES\n\nA student-reported food outlet near the main cafeteria area, known for Kathi rolls, burgers and snacks. Current operating status and location need verification."
+        },
+        {
+          "id": "7",
+          "label": "Amul Outlet",
+          "answer": "AMUL OUTLET\n\nA previously reported refreshment outlet. Healthy Hut was also known as Amul Parlour. Please confirm the current outlet name and counter location."
+        },
+        {
+          "id": "8",
+          "label": "Show All Food Outlets",
+          "answer": "KIET FOOD DIRECTORY\n\n1. Green Chilli\n2. Healthy Hut\n3. Nishu's\n4. BigTreat\n5. Nescafe\n6. Hungry Nites\n7. Amul Outlet\n\nSome outlet locations and current operating details are awaiting campus verification."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "label": "Academic Blocks (A to H)",
+      "children": [
+        {
+          "id": "1",
+          "label": "A-Block",
+          "answer": "A-BLOCK - ADMINISTRATION\n\nReported offices:\n1. Administration\n2. Registrar\n3. Accounts\n4. HR\n5. Reception\n\nLandmark: Main campus entrance.\n\nStatus: Provisional campus directory information."
+        },
+        {
+          "id": "2",
+          "label": "B-Block",
+          "answer": "B-BLOCK\n\nB-Block is part of the academic block area. Its current department-wise allocation has not been confirmed.\n\nPlease check the campus directory board."
+        },
+        {
+          "id": "3",
+          "label": "C-Block",
+          "answer": "C-BLOCK\n\nPreviously collected campus information associates C-Block with Mechanical Engineering classrooms and departmental laboratories, particularly for senior-year students.\n\nCurrent allocation needs verification."
+        },
+        {
+          "id": "4",
+          "label": "D-Block",
+          "answer": "D-BLOCK\n\nPreviously collected campus information associates D-Block with second-year Mechanical Engineering classrooms and facilities.\n\nCurrent allocation needs verification."
+        },
+        {
+          "id": "5",
+          "label": "E-Block",
+          "answer": "E-BLOCK - COMPUTER SCIENCE AND ENGINEERING\n\nE-Block is reported as a CSE academic area with classrooms on the first and second floors.\n\nCurrent department allocation should be confirmed with the campus directory."
+        },
+        {
+          "id": "6",
+          "label": "F-Block",
+          "answer": "F-BLOCK - MANAGEMENT AND PHARMACY AREA\n\nReported near the Football Ground and associated with management and pharmacy academic areas.\n\nExact department-to-building allocation needs verification."
+        },
+        {
+          "id": "7",
+          "label": "G-Block",
+          "answer": "G-BLOCK - IT AND CSIT\n\nPreviously collected campus information associates G-Block with:\n1. Information Technology (IT)\n2. Computer Science and Information Technology (CSIT)\n\nCurrent allocation needs verification."
+        },
+        {
+          "id": "8",
+          "label": "H-Block",
+          "answer": "H-BLOCK - COMPUTING LABORATORIES\n\nPreviously collected information reports these first-floor laboratories:\n\n1. DSA Lab - Room 103\n2. AI and ML Lab - Room 105\n3. Data Analytics and Cloud Computing - Room 106\n4. Web Technology Lab - Room 108\n\nPlease verify current room allocation before relying on it."
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "label": "Hostels",
+      "children": [
+        {
+          "id": "1",
+          "label": "Girls Hostels",
+          "children": [
+            {
+              "id": "1",
+              "label": "First Year Girls - Gargi",
+              "answer": "GARGI GIRLS HOSTEL\n\nAccording to the student-provided year-wise allocation, Gargi is for first-year girls.\n\nConfirm room and entry details with the hostel office."
+            },
+            {
+              "id": "2",
+              "label": "Second, Third and Fourth Year - Sarojini",
+              "answer": "SAROJINI GIRLS HOSTEL\n\nAccording to the student-provided year-wise allocation, Sarojini is for second, third and fourth-year girls.\n\nConfirm room and entry details with the hostel office."
+            },
+            {
+              "id": "3",
+              "label": "Saraswati Girls Hostel",
+              "answer": "SARASWATI GIRLS HOSTEL\n\nSaraswati is one of the listed KIET girls' hostels. Its current year-wise allocation needs confirmation."
+            },
+            {
+              "id": "4",
+              "label": "List All Girls Hostels",
+              "answer": "KIET GIRLS HOSTELS\n\n1. Gargi - First Year (student-provided allocation)\n2. Sarojini - Second, Third and Fourth Year (student-provided allocation)\n3. Saraswati - Year allocation not confirmed."
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "Boys Hostels",
+          "children": [
+            {
+              "id": "1",
+              "label": "C.V. Raman Hostel",
+              "answer": "C.V. RAMAN BOYS HOSTEL\n\nA listed KIET boys' hostel. Exact location and year allocation need confirmation."
+            },
+            {
+              "id": "2",
+              "label": "Aryabhatt Hostel",
+              "answer": "ARYABHATT BOYS HOSTEL\n\nA listed KIET boys' hostel. Exact location and year allocation need confirmation."
+            },
+            {
+              "id": "3",
+              "label": "Tagore Hostel",
+              "answer": "TAGORE BOYS HOSTEL\n\nA listed KIET boys' hostel. Exact location and year allocation need confirmation."
+            },
+            {
+              "id": "4",
+              "label": "Vivekanand Hostel",
+              "answer": "VIVEKANAND BOYS HOSTEL\n\nA listed KIET boys' hostel. Exact location and year allocation need confirmation."
+            },
+            {
+              "id": "5",
+              "label": "Chandragupt Hostel",
+              "answer": "CHANDRAGUPT BOYS HOSTEL\n\nA listed KIET boys' hostel. Exact location and year allocation need confirmation."
+            },
+            {
+              "id": "6",
+              "label": "Chanakya Hostel",
+              "answer": "CHANAKYA BOYS HOSTEL\n\nA listed KIET boys' hostel. Exact location and year allocation need confirmation."
+            },
+            {
+              "id": "7",
+              "label": "Abhimanyu Hostel",
+              "answer": "ABHIMANYU HOSTEL\n\nAn off-campus hostel reported to have campus shuttle connectivity. Confirm current transport arrangements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "label": "Departments",
+      "children": [
+        {
+          "id": "1",
+          "label": "Computer Science and Engineering (CSE)",
+          "answer": "CSE - COMPUTER SCIENCE AND ENGINEERING\n\nReported block: E-Block.\n\nCurrent department and floor allocation should be confirmed."
+        },
+        {
+          "id": "2",
+          "label": "Computer Science (CS)",
+          "answer": "COMPUTER SCIENCE\n\nThe programme is listed in KIET academic information. Exact block and floor are not confirmed."
+        },
+        {
+          "id": "3",
+          "label": "Artificial Intelligence (AI)",
+          "answer": "ARTIFICIAL INTELLIGENCE\n\nExact department block and floor are not confirmed. AI laboratory information is separately reported for H-Block, Room 105."
+        },
+        {
+          "id": "4",
+          "label": "CSE - Artificial Intelligence and Machine Learning",
+          "answer": "CSE - AI AND ML\n\nExact department classroom block and floor are not confirmed."
+        },
+        {
+          "id": "5",
+          "label": "Information Technology (IT)",
+          "answer": "INFORMATION TECHNOLOGY\n\nReported block: G-Block.\n\nCurrent allocation needs verification."
+        },
+        {
+          "id": "6",
+          "label": "Computer Science and Information Technology (CSIT)",
+          "answer": "CSIT\n\nReported block: G-Block.\n\nCurrent allocation needs verification."
+        },
+        {
+          "id": "7",
+          "label": "CSE - Data Science",
+          "answer": "CSE - DATA SCIENCE\n\nExact block and floor are not confirmed."
+        },
+        {
+          "id": "8",
+          "label": "CSE - Cyber Security",
+          "answer": "CSE - CYBER SECURITY\n\nExact block and floor are not confirmed."
+        },
+        {
+          "id": "9",
+          "label": "Electronics and Communication (ECE)",
+          "answer": "ECE - ELECTRONICS AND COMMUNICATION ENGINEERING\n\nExact block and floor are not confirmed."
+        },
+        {
+          "id": "10",
+          "label": "Electrical and Electronics (EEE)",
+          "answer": "EEE - ELECTRICAL AND ELECTRONICS ENGINEERING\n\nExact block and floor are not confirmed."
+        },
+        {
+          "id": "11",
+          "label": "Mechanical Engineering",
+          "answer": "MECHANICAL ENGINEERING\n\nPreviously reported academic areas: C-Block and D-Block.\n\nExact current year-wise allocation needs verification."
+        },
+        {
+          "id": "12",
+          "label": "Electrical and Computer Engineering",
+          "answer": "ELECTRICAL AND COMPUTER ENGINEERING\n\nExact block and floor are not confirmed."
+        },
+        {
+          "id": "13",
+          "label": "ECE - VLSI Design",
+          "answer": "ECE - VLSI DESIGN\n\nExact block and floor are not confirmed."
+        },
+        {
+          "id": "14",
+          "label": "Advanced Mechatronics",
+          "answer": "ADVANCED MECHATRONICS AND INDUSTRIAL AUTOMATION\n\nExact block and floor are not confirmed."
+        },
+        {
+          "id": "15",
+          "label": "MBA - Management",
+          "answer": "SCHOOL OF MANAGEMENT - MBA\n\nReported academic area: F-Block vicinity. Exact building allocation needs confirmation."
+        },
+        {
+          "id": "16",
+          "label": "MCA - Computer Applications",
+          "answer": "MASTER OF COMPUTER APPLICATIONS\n\nExact block and floor are not confirmed."
+        },
+        {
+          "id": "17",
+          "label": "Pharmacy",
+          "answer": "SCHOOL OF PHARMACY\n\nReported academic area: F-Block vicinity. Exact building allocation needs confirmation."
+        },
+        {
+          "id": "18",
+          "label": "Applied Sciences and Humanities",
+          "answer": "APPLIED SCIENCES AND HUMANITIES\n\nIncludes foundational subjects such as Mathematics, Physics and Chemistry. Exact block and floor are not confirmed."
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "label": "Sports Grounds and Facilities",
+      "children": [
+        {
+          "id": "1",
+          "label": "Football and Hockey Ground",
+          "answer": "FOOTBALL-CUM-HOCKEY GROUND\n\nA sports ground used for football and hockey activities. It is also a landmark near the reported F-Block, Management and Pharmacy area."
+        },
+        {
+          "id": "2",
+          "label": "Cricket Ground",
+          "answer": "CRICKET GROUND\n\nKIET sports infrastructure information lists a natural-turf cricket ground, pitches and practice facilities."
+        },
+        {
+          "id": "3",
+          "label": "Basketball Court",
+          "answer": "BASKETBALL COURT\n\nA dedicated basketball sports facility."
+        },
+        {
+          "id": "4",
+          "label": "Volleyball Grounds",
+          "answer": "VOLLEYBALL GROUNDS\n\nTwo volleyball grounds are listed in the campus sports infrastructure."
+        },
+        {
+          "id": "5",
+          "label": "Lawn Tennis Ground",
+          "answer": "LAWN TENNIS GROUND\n\nDedicated lawn tennis facility."
+        },
+        {
+          "id": "6",
+          "label": "SSB Training Ground",
+          "answer": "SSB TRAINING GROUND\n\nDedicated SSB training facility."
+        },
+        {
+          "id": "7",
+          "label": "Gymnasium",
+          "answer": "GYMNASIUM\n\nCampus fitness and gymnasium facility. Check the latest campus schedule for access timings."
+        },
+        {
+          "id": "8",
+          "label": "Indoor Sports",
+          "answer": "INDOOR SPORTS FACILITIES\n\nReported facilities include badminton, table tennis, billiards, chess and carrom."
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "label": "Other Campus Facilities",
+      "children": [
+        {
+          "id": "1",
+          "label": "Medical Centre",
+          "answer": "CAMPUS MEDICAL CENTRE\n\nCampus medical and first-aid support facility. Check with campus security or reception for the exact route and current service details."
+        },
+        {
+          "id": "2",
+          "label": "Main Auditorium",
+          "answer": "MAIN AUDITORIUM\n\nKIET's auditorium is used for major college events, seminars, presentations and cultural activities."
+        },
+        {
+          "id": "3",
+          "label": "ICICI ATM",
+          "answer": "ICICI ATM\n\nThe ATM is listed near the Main Gate in the previously collected student manual information. Confirm its current operating status."
+        },
+        {
+          "id": "4",
+          "label": "Temple",
+          "answer": "KIET CAMPUS TEMPLE\n\nA campus temple. Exact walking directions need verification."
+        },
+        {
+          "id": "5",
+          "label": "Multi Purpose Complex",
+          "answer": "MULTI PURPOSE COMPLEX\n\nA listed campus facility. Exact internal location and activities need verification."
+        }
+      ]
+    }
+  ]
+}
